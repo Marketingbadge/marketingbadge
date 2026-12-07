@@ -1,16 +1,14 @@
-## Hi there 👋
+ markdown
+### Welcome to Marketing Badge 👋
 
-<!--
-**Marketingbadge/marketingbadge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Marketing is crowded—we hand-pick the best of the best marketing resources so you don't have to waste time searching.
 
-Here are some ideas to get you started:
+Explore our curated directory at **[Marketing Badge](https://marketingbadge.com/)**:
+* 🛠️ **Marketing Software:** Top-rated tools to automate and scale your campaigns.
+* 🎓 **Marketing Courses:** Vetted training programs to sharpen your skills.
+* 🤝 **Marketing Agencies:** Trusted partners for growth, SEO, and paid media.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+🔗 **Website:** [marketingbadge.com](https://marketingbadge.com/)  
+📸 **Instagram:** [@marketingbadge](https://instagram.com)
